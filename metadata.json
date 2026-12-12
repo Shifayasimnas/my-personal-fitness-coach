@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Fitness Coach",
+  "description": "Local personal workout planner, exercise tracker, progress charts, and daily 2:00 PM reminder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
